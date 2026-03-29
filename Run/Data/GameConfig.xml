@@ -1,0 +1,21 @@
+<GameConfig
+
+	pachinkoBallRadius ="10~30"
+
+	pachinkoNumDiscBumpers="10"
+	pachinkoDiscBumperRadius="5~50"
+
+	pachinkoNumCapsuleBumpers="10"
+	pachinkoCapsuleBumperLength="1~150"
+	pachinkoCapsuleBumperRadius="5~50"
+
+	pachinkoNumObbBumpers="10"
+	pachinkoObbBumperWidth="5~80"
+	
+	pachinkoWallElasticity="0.90"
+	pachinkoBumperElasticity="0.01~0.99"
+	
+	pachinkoExtraWarpHeight="300"
+
+/>
+
